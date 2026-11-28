@@ -1,0 +1,25 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101a22">
+<title>O Atlas das Marés Mudas</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app" class="shell">
+  <header class="topbar"><div class="brand"><span class="sigil">✦</span><div><strong>O ATLAS DAS MARÉS MUDAS</strong><small>CRÔNICAS DE LÚMEN · CAPÍTULO <span id="chapterNum">I</span></small></div></div><div class="top-actions"><span class="location-tag" id="locationName">Porto-Candeia</span><button class="icon-btn" data-screen="map" title="Mapa (M)">⌖</button><button class="icon-btn" data-screen="pause" title="Pausar (Esc)">Ⅱ</button></div></header>
+  <section class="game-layout">
+    <div class="viewport-wrap"><canvas id="world" width="800" height="500" aria-label="Mundo do jogo"></canvas><div class="zone-title" id="zoneTitle"><span>PORTO-CANDEIA</span><small>O cais das últimas luzes</small></div><div class="toast" id="toast"></div><div class="prompt" id="prompt">WASD mover · E conversar</div>
+    <div class="dialogue hidden" id="dialogue"><div class="portrait" id="portrait"><canvas width="112" height="132" id="portraitCanvas"></canvas></div><div class="dialogue-content"><div class="dialogue-head"><strong id="speaker">—</strong><span id="expression">●</span></div><div id="dialogueText"></div><div id="choices" class="choices"></div><button id="dialogueNext" class="next-btn">CONTINUAR <span>↵</span></button></div></div>
+    <div class="battle hidden" id="battle"><div class="battle-title"><span>CONFRONTO</span><small id="battleName">—</small></div><div class="battle-foe" id="battleFoe"></div><div class="battle-info" id="battleInfo"></div><div class="battle-log" id="battleLog"></div><div class="battle-actions" id="battleActions"></div></div>
+    <div class="screen hidden" id="screen"></div>
+    </div>
+    <aside class="sidebar"><section class="hero-card"><div class="hero-head"><div class="mini-portrait" id="heroPortrait"></div><div><strong>Lia Vey</strong><small>Cartógrafa · Nv. <span id="level">1</span></small></div><button class="tiny-btn" data-screen="character">↗</button></div><div class="statline"><span>PV</span><div class="meter"><i id="hpBar"></i></div><b id="hpText"></b></div><div class="statline"><span>FOCO</span><div class="meter mana"><i id="mpBar"></i></div><b id="mpText"></b></div><div class="xp-line"><span>EXP</span><div class="meter xp"><i id="xpBar"></i></div><b id="xpText"></b></div></section>
+    <section class="party-strip"><div class="section-label">COMPANHEIROS</div><div id="party" class="party-list"></div></section>
+    <section class="objective-card"><div class="section-label">✦ OBJETIVO ATUAL <button class="text-btn" data-screen="quests">VER DIÁRIO</button></div><strong id="objectiveName">Uma carta de sal</strong><p id="objectiveText">Encontre Nilo no cais e descubra por que a carta mudou.</p><div class="quest-step" id="questStep">○ Fale com Nilo</div></section>
+    <section class="quick-menu"><button data-screen="inventory"><span>▣</span> Bolsa <kbd>I</kbd></button><button data-screen="quests"><span>☷</span> Diário <kbd>J</kbd></button><button data-screen="map"><span>⌖</span> Mapa <kbd>M</kbd></button><button data-screen="skills"><span>✧</span> Técnicas <kbd>K</kbd></button></section>
+    <footer class="footer-stats"><span>◈ <b id="gold">12</b> conchas</span><span id="saveStatus">● salvo</span></footer>
+    </aside>
+  </section>
+  <footer class="bottom-bar"><span>WASD mover</span><span>E interagir</span><span>I bolsa</span><span>J diário</span><span>M mapa</span><span>ESC pausar</span><span class="version">VERSÃO 1.0 · SALVAMENTO LOCAL</span></footer>
+</main><script src="src/data.js"></script><script src="src/engine.js"></script><script src="src/systems.js"></script><script src="src/app.js"></script>
+</body></html>
